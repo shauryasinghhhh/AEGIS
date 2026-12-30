@@ -1,5 +1,4 @@
 from fastapi import FastAPI
-
 from backend.app.api.logs import router as logs_router
 from backend.app.api.simulation import router as simulation_router
 from backend.app.api.detection import router as detection_router
@@ -37,5 +36,7 @@ def root():
 @app.get("/health")
 def health_check():
     return {
-        "status": "healthy"
+        "status": "healthy",
+        "service": "AEGIS",
+        "version": "0.1.0"
     }
