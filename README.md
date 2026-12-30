@@ -46,3 +46,35 @@ Feature Engineering
       FastAPI
          ↓
    React Dashboard
+
+## Technology Stack
+
+### Backend
+- Python
+- FastAPI
+- PostgreSQL
+- SQLAlchemy
+
+### Machine Learning
+- Isolation Forest for anomaly detection
+- HDBSCAN for behavioral clustering
+- Explainable risk scoring
+
+### Frontend
+- React
+- Interactive threat monitoring dashboard
+- Attack graph visualization
+
+### Infrastructure
+- Docker
+- Docker Compose
+- REST API architecture
+
+## Project Structure
+
+- `backend/` – Backend API and ML logic
+- `frontend/` – Interactive dashboard
+- `datasets/` – Dataset files
+- `tests/` – Test cases
+- `docs/` – Project documentation
+- `docker/` – Docker configuration
