@@ -78,3 +78,23 @@ Feature Engineering
 - `tests/` – Test cases
 - `docs/` – Project documentation
 - `docker/` – Docker configuration
+
+## Backend Setup
+
+### Prerequisites
+- Python 3.10+
+- pip
+
+### Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/shauryasinghhhh/AEGIS.git
+cd AEGIS
+python3 -m venv venv
+source venv/bin/activate
+
+pip install -r backend/requirements.txt
+uvicorn backend.app.main:app --reload
+git diff --check
